@@ -8,7 +8,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-releases depName=rustfs/cli
-RUSTFS_CLI_VERSION=0.1.36
+RUSTFS_CLI_VERSION=0.1.38
 
 rustfs_cli_arch="$(dpkg --print-architecture)"
 rustfs_cli_asset="rustfs-cli_${RUSTFS_CLI_VERSION}_${rustfs_cli_arch}.deb"
