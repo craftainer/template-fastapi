@@ -39,7 +39,7 @@ services:
   # writes the same key pair under RustFS's required filenames
   # (RUSTFS_TLS_PATH expects exactly rustfs_cert.pem/rustfs_key.pem).
   smoke-tls-cert:
-    image: alpine/openssl:latest@sha256:6821afa2476e11be343f29275f2ca24291720ff0a7148bd131fd8e314ff26d9e
+    image: alpine/openssl:latest@sha256:5a8034c63380257ea9aa9b7e3f34a0c3a454103cadc1ac5f401a11ead041736c
     entrypoint: ["sh", "-c"]
     command:
       # chmod: this container runs as root, but Keycloak's image runs as
