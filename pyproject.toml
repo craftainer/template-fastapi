@@ -27,7 +27,7 @@ dependencies = [
     "aiomqtt==2.5.1",
     "opentelemetry-instrumentation-fastapi==0.66b2",
     "opentelemetry-instrumentation-sqlalchemy==0.66b2",
-    "granian==2.8.7",
+    "granian==3.0.0",
     "craftainer-crud[mqtt,xml]>=0.11.0,<0.12",
     "craftainer-observability[otel,sqlalchemy,redis,s3,http,analytics]>=0.5.0,<0.6",
 ]
